@@ -1,4 +1,4 @@
-# BanAD_domain.yaml - 1439 rules
+# BanAD_domain.yaml - 1438 rules
 payload:
   - +.09mk.cn
   - +.100peng.com
@@ -305,7 +305,6 @@ payload:
   - +.switchadhub.com
   - +.sycbbs.com
   - +.synacast.com
-  - +.sysdig.com
   - +.talkingdata.com
   - +.talkingdata.net
   - +.tansuotv.com
