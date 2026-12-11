@@ -1,36 +1,36 @@
 {
   "schema": 1,
-  "version": 66,
-  "generatedAt": "2026-12-10T14:54:02.087Z",
+  "version": 67,
+  "generatedAt": "2026-12-11T15:53:45.181Z",
   "upstream": {
     "acl": {
       "repo": "ACL4SSR/ACL4SSR",
-      "sha": "c3df0d4673d8adf41aa911174332814b9dc73464",
-      "date": "2026-12-04T12:26:17Z"
+      "sha": "ecd741b702ad91225cd83303f6854cc1a43dc696",
+      "date": "2026-12-11T13:10:47Z"
     },
     "meta": {
       "repo": "MetaCubeX/meta-rules-dat",
       "tag": "latest",
-      "publishedAt": "2026-12-10T10:36:45Z"
+      "publishedAt": "2026-12-11T11:41:34Z"
     }
   },
   "files": [
     {
       "path": "dist/geo/ASN.mmdb",
-      "bytes": 9099229,
-      "sha256": "e9322ef4050acd60bb430bda847d0cf7141140a1591c3ae00a5463ad34f5b29a",
+      "bytes": 9076527,
+      "sha256": "e8cede591d160c88646a255db7f25da9088bbc9fcf8a3301425e375da07f462b",
       "upstreamAsset": "GeoLite2-ASN.mmdb"
     },
     {
       "path": "dist/geo/geoip.metadb",
       "bytes": 8447557,
-      "sha256": "89f581e81528709c7ea4fdfd77a69d824fd1269b1bd701f3947f0f022a5639fa",
+      "sha256": "479021c6933ab6e00f11a1dd0812e7272b3d63abac356f009cac0df5bc09ccc5",
       "upstreamAsset": "geoip.metadb"
     },
     {
       "path": "dist/geo/geosite.dat",
-      "bytes": 4373454,
-      "sha256": "95ff63fe192d2254a53bf7791af55cce7bece1008c4a3b236bbea4c4fed11275",
+      "bytes": 4373502,
+      "sha256": "b4a0b15a3f66de28a7f8f6c7bc58e2009c2497b324e6ab853483613b286ce2b8",
       "upstreamAsset": "geosite.dat"
     },
     {
@@ -247,20 +247,20 @@
     },
     {
       "path": "geo/ASN.mmdb",
-      "bytes": 9099229,
-      "sha256": "e9322ef4050acd60bb430bda847d0cf7141140a1591c3ae00a5463ad34f5b29a",
+      "bytes": 9076527,
+      "sha256": "e8cede591d160c88646a255db7f25da9088bbc9fcf8a3301425e375da07f462b",
       "upstreamAsset": "GeoLite2-ASN.mmdb"
     },
     {
       "path": "geo/geoip.metadb",
       "bytes": 8447557,
-      "sha256": "89f581e81528709c7ea4fdfd77a69d824fd1269b1bd701f3947f0f022a5639fa",
+      "sha256": "479021c6933ab6e00f11a1dd0812e7272b3d63abac356f009cac0df5bc09ccc5",
       "upstreamAsset": "geoip.metadb"
     },
     {
       "path": "geo/geosite.dat",
-      "bytes": 4373454,
-      "sha256": "95ff63fe192d2254a53bf7791af55cce7bece1008c4a3b236bbea4c4fed11275",
+      "bytes": 4373502,
+      "sha256": "b4a0b15a3f66de28a7f8f6c7bc58e2009c2497b324e6ab853483613b286ce2b8",
       "upstreamAsset": "geosite.dat"
     },
     {
