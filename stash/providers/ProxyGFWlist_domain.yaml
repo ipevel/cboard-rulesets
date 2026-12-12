@@ -1,4 +1,4 @@
-# ProxyGFWlist_domain.yaml - 4487 rules
+# ProxyGFWlist_domain.yaml - 4489 rules
 payload:
   - +.000webhost.com
   - +.0rz.tw
@@ -610,6 +610,7 @@ payload:
   - +.businessinsider.com
   - +.businesstoday.com.tw
   - +.busu.org
+  - +.buygpt.pro
   - +.buzzorange.com
   - +.buzzsprout.com
   - +.bvpn.com
@@ -852,6 +853,7 @@ payload:
   - +.codeskulptor.org
   - +.cofacts.tw
   - +.coffeemanga.to
+  - +.cohere.com
   - +.coinbase.com
   - +.coinbene.com
   - +.coinex.com
