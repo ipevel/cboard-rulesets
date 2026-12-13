@@ -843,7 +843,7 @@ func main() {
 			attrSet[a] = true
 		}
 		for _, req := range required {
-			if strings.HasPrefix(req, "!") {
+			if strings.HasPrefix(req, "-") {
 				if attrSet[req[1:]] {
 					return false
 				}
