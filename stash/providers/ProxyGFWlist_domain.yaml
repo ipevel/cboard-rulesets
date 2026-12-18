@@ -1,4 +1,4 @@
-# ProxyGFWlist_domain.yaml - 4489 rules
+# ProxyGFWlist_domain.yaml - 4490 rules
 payload:
   - +.000webhost.com
   - +.0rz.tw
@@ -2563,6 +2563,7 @@ payload:
   - +.mobatek.net
   - +.mobile01.com
   - +.mobileways.de
+  - +.mobilism.org
   - +.moby.to
   - +.mod.io
   - +.modernchinastudies.org
