@@ -1,4 +1,4 @@
-# ProxyGFWlist_domain.yaml - 4490 rules
+# ProxyGFWlist_domain.yaml - 4493 rules
 payload:
   - +.000webhost.com
   - +.0rz.tw
@@ -1136,6 +1136,7 @@ payload:
   - +.eevpn.com
   - +.efksoft.com
   - +.efukt.com
+  - +.ehgt.org
   - +.eic-av.com
   - +.eireinikotaerukai.com
   - +.eksisozluk.com
@@ -2148,6 +2149,7 @@ payload:
   - +.itemfix.com
   - +.itiger.com
   - +.itigerup.com
+  - +.itsacg.com
   - +.itshidden.com
   - +.itweet.net
   - +.iuhrdf.org
@@ -2716,6 +2718,7 @@ payload:
   - +.nfscofficial.com
   - +.nftstorage.link
   - +.nga.mil
+  - +.nhentai.com
   - +.nhentai.net
   - +.nic.cz.cc
   - +.nic.gov
