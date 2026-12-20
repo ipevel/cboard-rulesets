@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 75,
-  "generatedAt": "2026-12-19T05:47:39.650Z",
+  "version": 76,
+  "generatedAt": "2026-12-20T05:45:12.154Z",
   "upstream": {
     "acl": {
       "repo": "ACL4SSR/ACL4SSR",
@@ -11,7 +11,7 @@
     "meta": {
       "repo": "MetaCubeX/meta-rules-dat",
       "tag": "latest",
-      "publishedAt": "2026-12-19T01:30:00Z"
+      "publishedAt": "2026-12-20T01:17:20Z"
     }
   },
   "files": [
@@ -24,13 +24,13 @@
     {
       "path": "dist/geo/geoip.metadb",
       "bytes": 8537284,
-      "sha256": "24600e5565bc2d5f3cb49c112e42d35c51c5e8db06b58c1335a9ab4dbeeff8ea",
+      "sha256": "3c47dd4dfeeb81106b53dfc38bafda076a98c73a051ff1de8f23709021e08b37",
       "upstreamAsset": "geoip.metadb"
     },
     {
       "path": "dist/geo/geosite.dat",
-      "bytes": 4360165,
-      "sha256": "a2649047390a543369f7b48e473a18ee0074fb034e15f1a3fecb2d593988016a",
+      "bytes": 4374709,
+      "sha256": "9a8ec164b9b9f15636d2f8c10ebb3340d39e9d54dd2a541e368aa55fd76b12ca",
       "upstreamAsset": "geosite.dat"
     },
     {
@@ -254,13 +254,13 @@
     {
       "path": "geo/geoip.metadb",
       "bytes": 8537284,
-      "sha256": "24600e5565bc2d5f3cb49c112e42d35c51c5e8db06b58c1335a9ab4dbeeff8ea",
+      "sha256": "3c47dd4dfeeb81106b53dfc38bafda076a98c73a051ff1de8f23709021e08b37",
       "upstreamAsset": "geoip.metadb"
     },
     {
       "path": "geo/geosite.dat",
-      "bytes": 4360165,
-      "sha256": "a2649047390a543369f7b48e473a18ee0074fb034e15f1a3fecb2d593988016a",
+      "bytes": 4374709,
+      "sha256": "9a8ec164b9b9f15636d2f8c10ebb3340d39e9d54dd2a541e368aa55fd76b12ca",
       "upstreamAsset": "geosite.dat"
     },
     {
