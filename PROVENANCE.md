@@ -1,12 +1,12 @@
 # 产出谱系（自动生成，勿手工编辑）
 
-生成时间：2026-12-23T06:40:39.131Z
-版本：VERSION 79
+生成时间：2026-12-24T06:51:44.045Z
+版本：VERSION 80
 
 ## 上游坐标
 
 - 分流清单：`ACL4SSR/ACL4SSR` @ `5ff7653a9d5e55a5fce775387d4b647812b69e2d`（2026-12-19T03:29:39Z）
-- geo 数据库：`MetaCubeX/meta-rules-dat` release `latest`（2026-12-23T02:43:30Z）
+- geo 数据库：`MetaCubeX/meta-rules-dat` release `latest`（2026-12-24T02:52:47Z）
 
 ## 两种形态
 
@@ -20,7 +20,7 @@
 |---|---|---|
 | `dist/rules/ai.list` *(内核形态)* | 68 | AI.list, OpenAi.list, ClaudeAI.list, Gemini.list |
 | `dist/rules/apple.list` *(内核形态)* | 29 | Apple.list |
-| `dist/rules/banad.list` *(内核形态)* | 1461 | BanAD.list, reject.txt.list |
+| `dist/rules/banad.list` *(内核形态)* | 1340 | BanAD.list, reject.txt.list |
 | `dist/rules/banprogramad.list` *(内核形态)* | 1010 | BanProgramAD.list |
 | `dist/rules/china-domain.list` *(内核形态)* | 743 | ChinaDomain.list, Baidu.list, Tencent.list, Alibaba.list, ByteDance.list, Wechat.list, UnBan.list, direct.txt.list, geolocation-cn.txt.list |
 | `dist/rules/china-ip.list` *(内核形态)* | 9339 | ChinaIp.list, ChinaIpV6.list, ChinaCompanyIp.list |
@@ -39,7 +39,7 @@
 | `geo/geosite.dat` | — | release 资产 `geosite.dat` |
 | `rules/ai.txt` | 68 | AI.list, OpenAi.list, ClaudeAI.list, Gemini.list |
 | `rules/apple.txt` | 29 | Apple.list |
-| `rules/banad.txt` | 1461 | BanAD.list, reject.txt.list |
+| `rules/banad.txt` | 1340 | BanAD.list, reject.txt.list |
 | `rules/banprogramad.txt` | 1010 | BanProgramAD.list |
 | `rules/china-domain.txt` | 743 | ChinaDomain.list, Baidu.list, Tencent.list, Alibaba.list, ByteDance.list, Wechat.list, UnBan.list, direct.txt.list, geolocation-cn.txt.list |
 | `rules/china-ip.txt` | 9339 | ChinaIp.list, ChinaIpV6.list, ChinaCompanyIp.list |

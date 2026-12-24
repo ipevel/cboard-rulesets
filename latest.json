@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 79,
-  "generatedAt": "2026-12-23T06:40:39.131Z",
+  "version": 80,
+  "generatedAt": "2026-12-24T06:51:44.045Z",
   "upstream": {
     "acl": {
       "repo": "ACL4SSR/ACL4SSR",
@@ -11,7 +11,7 @@
     "meta": {
       "repo": "MetaCubeX/meta-rules-dat",
       "tag": "latest",
-      "publishedAt": "2026-12-23T02:43:30Z"
+      "publishedAt": "2026-12-24T02:52:47Z"
     }
   },
   "files": [
@@ -23,14 +23,14 @@
     },
     {
       "path": "dist/geo/geoip.metadb",
-      "bytes": 8537284,
-      "sha256": "7cd77a17f9756eeacf5cae46b1084d5fe3da86ea45dce1312dff63a68784bdfd",
+      "bytes": 8595934,
+      "sha256": "37b784d1ca63d63b7f3c14fa14c39e8b9d44b181f005b06dd9a56a8404e258fa",
       "upstreamAsset": "geoip.metadb"
     },
     {
       "path": "dist/geo/geosite.dat",
-      "bytes": 4378050,
-      "sha256": "c32904b5fd6c7b5075ff49991ae6501462195e2c2f5976282b029c52431fa193",
+      "bytes": 4378243,
+      "sha256": "a0340dbd1c875b0fe646a20acbe6d39d480e2dfa875456dcd07a78f9d490b920",
       "upstreamAsset": "geosite.dat"
     },
     {
@@ -60,9 +60,9 @@
     },
     {
       "path": "dist/rules/banad.list",
-      "bytes": 44607,
-      "sha256": "9c9937f1dbb2b3a522890af0edd455ee71f45ad38890951ae6a5b1f22c691b00",
-      "rules": 1461,
+      "bytes": 40588,
+      "sha256": "1563065ba6a5df5904791b20a1e1da39d5e26a05e2cc8364405881561e74f1ab",
+      "rules": 1340,
       "sources": [
         "BanAD.list",
         "reject.txt.list"
@@ -253,14 +253,14 @@
     },
     {
       "path": "geo/geoip.metadb",
-      "bytes": 8537284,
-      "sha256": "7cd77a17f9756eeacf5cae46b1084d5fe3da86ea45dce1312dff63a68784bdfd",
+      "bytes": 8595934,
+      "sha256": "37b784d1ca63d63b7f3c14fa14c39e8b9d44b181f005b06dd9a56a8404e258fa",
       "upstreamAsset": "geoip.metadb"
     },
     {
       "path": "geo/geosite.dat",
-      "bytes": 4378050,
-      "sha256": "c32904b5fd6c7b5075ff49991ae6501462195e2c2f5976282b029c52431fa193",
+      "bytes": 4378243,
+      "sha256": "a0340dbd1c875b0fe646a20acbe6d39d480e2dfa875456dcd07a78f9d490b920",
       "upstreamAsset": "geosite.dat"
     },
     {
@@ -286,9 +286,9 @@
     },
     {
       "path": "rules/banad.txt",
-      "bytes": 44818,
-      "sha256": "9784d110f192f46fd5df4c7c51133adddc6127ef3722d1361816e29ebed11b29",
-      "rules": 1461,
+      "bytes": 40799,
+      "sha256": "c911eece7f0f9cee7e3ca0fc163628be84d68721ddcf5db079c4ca5ebcb79d61",
+      "rules": 1340,
       "sources": [
         "BanAD.list",
         "reject.txt.list"
