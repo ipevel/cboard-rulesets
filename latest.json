@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 80,
-  "generatedAt": "2026-12-24T06:51:44.045Z",
+  "version": 81,
+  "generatedAt": "2026-12-25T07:08:51.539Z",
   "upstream": {
     "acl": {
       "repo": "ACL4SSR/ACL4SSR",
@@ -11,26 +11,26 @@
     "meta": {
       "repo": "MetaCubeX/meta-rules-dat",
       "tag": "latest",
-      "publishedAt": "2026-12-24T02:52:47Z"
+      "publishedAt": "2026-12-25T02:43:08Z"
     }
   },
   "files": [
     {
       "path": "dist/geo/ASN.mmdb",
-      "bytes": 9112934,
-      "sha256": "f539e23a2dfedeecfafe85b188fe22e647352dd3760f469d709f3ce2e7f2ea8e",
+      "bytes": 9094343,
+      "sha256": "397f7c0549849a70463779c0710aa17c098ab705d98d0231f97e4cf4127a88c8",
       "upstreamAsset": "GeoLite2-ASN.mmdb"
     },
     {
       "path": "dist/geo/geoip.metadb",
       "bytes": 8595934,
-      "sha256": "37b784d1ca63d63b7f3c14fa14c39e8b9d44b181f005b06dd9a56a8404e258fa",
+      "sha256": "dcb23b25de6160f033c0cab357e9d611fca1fd635a174e5466e84463a0d536a1",
       "upstreamAsset": "geoip.metadb"
     },
     {
       "path": "dist/geo/geosite.dat",
-      "bytes": 4378243,
-      "sha256": "a0340dbd1c875b0fe646a20acbe6d39d480e2dfa875456dcd07a78f9d490b920",
+      "bytes": 4395398,
+      "sha256": "d2102ff074f10e8ebdd5d53e34af7c75a72cb1226ae041427e129c43f49eae67",
       "upstreamAsset": "geosite.dat"
     },
     {
@@ -247,20 +247,20 @@
     },
     {
       "path": "geo/ASN.mmdb",
-      "bytes": 9112934,
-      "sha256": "f539e23a2dfedeecfafe85b188fe22e647352dd3760f469d709f3ce2e7f2ea8e",
+      "bytes": 9094343,
+      "sha256": "397f7c0549849a70463779c0710aa17c098ab705d98d0231f97e4cf4127a88c8",
       "upstreamAsset": "GeoLite2-ASN.mmdb"
     },
     {
       "path": "geo/geoip.metadb",
       "bytes": 8595934,
-      "sha256": "37b784d1ca63d63b7f3c14fa14c39e8b9d44b181f005b06dd9a56a8404e258fa",
+      "sha256": "dcb23b25de6160f033c0cab357e9d611fca1fd635a174e5466e84463a0d536a1",
       "upstreamAsset": "geoip.metadb"
     },
     {
       "path": "geo/geosite.dat",
-      "bytes": 4378243,
-      "sha256": "a0340dbd1c875b0fe646a20acbe6d39d480e2dfa875456dcd07a78f9d490b920",
+      "bytes": 4395398,
+      "sha256": "d2102ff074f10e8ebdd5d53e34af7c75a72cb1226ae041427e129c43f49eae67",
       "upstreamAsset": "geosite.dat"
     },
     {

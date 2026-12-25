@@ -1,12 +1,12 @@
 # 产出谱系（自动生成，勿手工编辑）
 
-生成时间：2026-12-24T06:51:44.045Z
-版本：VERSION 80
+生成时间：2026-12-25T07:08:51.539Z
+版本：VERSION 81
 
 ## 上游坐标
 
 - 分流清单：`ACL4SSR/ACL4SSR` @ `5ff7653a9d5e55a5fce775387d4b647812b69e2d`（2026-12-19T03:29:39Z）
-- geo 数据库：`MetaCubeX/meta-rules-dat` release `latest`（2026-12-24T02:52:47Z）
+- geo 数据库：`MetaCubeX/meta-rules-dat` release `latest`（2026-12-25T02:43:08Z）
 
 ## 两种形态
 
