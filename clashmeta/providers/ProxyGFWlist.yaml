@@ -1,4 +1,4 @@
-# ProxyGFWlist - 4477 rules
+# ProxyGFWlist - 4481 rules
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,0rz.tw
@@ -1517,6 +1517,7 @@ payload:
   - DOMAIN-SUFFIX,gjczz.com
   - DOMAIN-SUFFIX,glarity.app
   - DOMAIN-SUFFIX,glass8.eu
+  - DOMAIN-SUFFIX,gle
   - DOMAIN-SUFFIX,global.bing.com
   - DOMAIN-SUFFIX,global.ssl.fastly.net
   - DOMAIN-SUFFIX,globaljihad.net
@@ -1558,6 +1559,8 @@ payload:
   - DOMAIN-SUFFIX,goodreaders.com
   - DOMAIN-SUFFIX,goodreads.com
   - DOMAIN-SUFFIX,goofind.com
+  - DOMAIN-SUFFIX,goog
+  - DOMAIN-SUFFIX,google
   - DOMAIN-SUFFIX,google.ac
   - DOMAIN-SUFFIX,google.ad
   - DOMAIN-SUFFIX,google.ae
@@ -4137,6 +4140,7 @@ payload:
   - DOMAIN-SUFFIX,weijingsheng.org
   - DOMAIN-SUFFIX,weiming.info
   - DOMAIN-SUFFIX,weisuo.ws
+  - DOMAIN-SUFFIX,welib.gl
   - DOMAIN-SUFFIX,welt.de
   - DOMAIN-SUFFIX,wemigrate.org
   - DOMAIN-SUFFIX,wengewang.org

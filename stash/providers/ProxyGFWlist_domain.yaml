@@ -1,4 +1,4 @@
-# ProxyGFWlist_domain.yaml - 4493 rules
+# ProxyGFWlist_domain.yaml - 4497 rules
 payload:
   - +.000webhost.com
   - +.0rz.tw
@@ -1522,6 +1522,7 @@ payload:
   - +.gjczz.com
   - +.glarity.app
   - +.glass8.eu
+  - +.gle
   - +.global.bing.com
   - +.global.ssl.fastly.net
   - +.globaljihad.net
@@ -1563,6 +1564,8 @@ payload:
   - +.goodreaders.com
   - +.goodreads.com
   - +.goofind.com
+  - +.goog
+  - +.google
   - +.google.ac
   - +.google.ad
   - +.google.ae
@@ -4151,6 +4154,7 @@ payload:
   - +.weijingsheng.org
   - +.weiming.info
   - +.weisuo.ws
+  - +.welib.gl
   - +.welt.de
   - +.wemigrate.org
   - +.wengewang.org
