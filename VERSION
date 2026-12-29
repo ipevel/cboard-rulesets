@@ -1,10 +1,10 @@
 mrs_bundle_version: 1
 source: MetaCubeX/meta-rules-dat@meta
-source_commit: 339cbd70d827d5461fa04a83a11319a637cb5a87
-source_date: 2026-12-28T02:18:03Z
-geosite_files: 2053
+source_commit: c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4
+source_date: 2026-12-29T04:21:00Z
+geosite_files: 2060
 geoip_files: 261
 custom_categories: fakeip-filter (121 rules, via mihomo convert-ruleset)
-payload_sha256: 127f7117ba3eb44180a0d492685618428125ff4aaf922363d7855b7dbe0701a1
-fetched_at: 2026-12-29T02:00:43Z
-built_at: 2026-12-29T02:00:43Z
+payload_sha256: 6bf52d0884eb34feaf02b17ae8643f65ecdae9d22ce8827af5f891317e3fcce4
+fetched_at: 2026-12-29T23:48:46Z
+built_at: 2026-12-29T23:48:46Z
